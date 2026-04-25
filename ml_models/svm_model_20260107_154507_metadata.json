@@ -1,0 +1,48 @@
+{
+  "model_type": "svm",
+  "timestamp": "20260107_154507",
+  "metrics": {
+    "accuracy": 0.79375,
+    "precision": 0.7694560669456066,
+    "recall": 0.9440451745379876,
+    "f1_score": 0.8478561549100968,
+    "roc_auc": 0.847783587328037,
+    "confusion_matrix": [
+      [
+        701,
+        551
+      ],
+      [
+        109,
+        1839
+      ]
+    ],
+    "cv_scores": [
+      0.5669502910882221,
+      0.7912266450040617,
+      0.7905844155844156,
+      0.9992301770592764,
+      0.3849025300705102
+    ],
+    "cv_mean": 0.7065788117612972
+  },
+  "feature_names": [
+    "token_similarity",
+    "structural_similarity",
+    "ast_similarity",
+    "identical_segments_count",
+    "near_identical_segments_count",
+    "complexity_difference",
+    "loc_difference",
+    "function_count_ratio",
+    "class_count_ratio",
+    "comment_ratio_difference",
+    "blank_lines_ratio",
+    "avg_line_length_difference",
+    "unique_token_ratio",
+    "operator_count_ratio",
+    "operand_count_ratio"
+  ],
+  "model_path": "ml_models\\svm_model_20260107_154507.pkl",
+  "scaler_path": "ml_models\\svm_scaler_20260107_154507.pkl"
+}

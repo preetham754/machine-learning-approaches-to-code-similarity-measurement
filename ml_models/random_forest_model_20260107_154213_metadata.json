@@ -1,0 +1,48 @@
+{
+  "model_type": "random_forest",
+  "timestamp": "20260107_154213",
+  "metrics": {
+    "accuracy": 0.7971875,
+    "precision": 0.8002773925104022,
+    "recall": 0.8886036960985626,
+    "f1_score": 0.8421308684018487,
+    "roc_auc": 0.8923594938037539,
+    "confusion_matrix": [
+      [
+        820,
+        432
+      ],
+      [
+        217,
+        1731
+      ]
+    ],
+    "cv_scores": [
+      0.4823334123784681,
+      0.7913907284768212,
+      0.7905844155844156,
+      0.9994866529774127,
+      0.3849025300705102
+    ],
+    "cv_mean": 0.6897395478975256
+  },
+  "feature_names": [
+    "token_similarity",
+    "structural_similarity",
+    "ast_similarity",
+    "identical_segments_count",
+    "near_identical_segments_count",
+    "complexity_difference",
+    "loc_difference",
+    "function_count_ratio",
+    "class_count_ratio",
+    "comment_ratio_difference",
+    "blank_lines_ratio",
+    "avg_line_length_difference",
+    "unique_token_ratio",
+    "operator_count_ratio",
+    "operand_count_ratio"
+  ],
+  "model_path": "ml_models\\random_forest_model_20260107_154213.pkl",
+  "scaler_path": "ml_models\\random_forest_scaler_20260107_154213.pkl"
+}
